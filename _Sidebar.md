@@ -16,7 +16,7 @@
 [getinvolved]: https://github.com/matdon90/SocialKnow/wiki/Get-Involved
 [devguide]: https://github.com/matdon90/SocialKnow/wiki/Developer-Guide
 [apidoc]: https://github.com/matdon90/SocialKnow/wiki/API-Documentation
-[contact]: https://github.com/matdon90/SocialKnow/wiki/wiki/Contact
+[contact]: https://github.com/matdon90/SocialKnow/wiki/Contact
 [articles]: https://github.com/matdon90/SocialKnow/wiki/wiki/Articles
 [discussions]: https://github.com/matdon90/SocialKnow/wiki/wiki/Discussions
 [events]: https://github.com/matdon90/SocialKnow/wiki/wiki/Events
